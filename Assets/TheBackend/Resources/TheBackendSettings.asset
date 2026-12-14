@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: TheBackendSettings
   m_EditorClassIdentifier: TheBackendSettings.dll::TheBackendSettings
   clientAppID: ca435920-d721-11f1-82cc-9b9cb95a1feb11891
-  signatureKey: ca435921-d721-11f1-82cc-9b9cb95a1feb11891
+  signatureKey: ca435921-d721-1169-e352-b434842d232711891
   functionAuthKey: 
-  packageName: com.Company.ProductName
+  packageName: com.KJB.Defence2D
   sendLogReport: 1
   timeOutSec: 100
   Version: 5.18.3
