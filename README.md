@@ -3,7 +3,7 @@
 
 ## 프로젝트 소개
 2D 도트 그래픽, 탑 다운 뷰로 진행되는 방치형 RPG와 타워 디펜스를 섞은 혼합형 RPG 입니다. 
-[플레이 영상](https://youtu.be/RVZdPwSSCk8)
+<p><a href="https://youtu.be/RVZdPwSSCk8">플레이 영상</a></p>
 
 ## 게임 다운로드 링크
 [게임 빌드](https://drive.google.com/drive/folders/1muJJiHtBZgwKApU33YLaJKkf-An3fi7N?usp=sharing)
