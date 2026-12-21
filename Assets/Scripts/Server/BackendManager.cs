@@ -3,9 +3,7 @@ using System.Collections.Concurrent;
 using BackEnd;
 using UnityEngine;
 
-/// <summary>뒤끝 공용 도우미: 초기화를 한 번만 하고, 다른 스레드에서 오는 비동기 응답을 큐에 넣어 다음 Update 에 메인 스레드로 넘김 (Unity API 를 안전하게 쓰려고).</summary>
-// [붙이는 위치] 붙이지 않음 — 첫 씬 로드 전 스스로 [BackendManager] 를 만들어 DontDestroyOnLoad / 키는 TheBackendSettings(뒤끝 메뉴 > Edit Settings)
-// ⚠ 호출 중 예외가 나면 bro = null 로 옴 → 받는 쪽은 null 도 실패로 처리
+
 public class BackendManager : MonoBehaviour
 {
     private static BackendManager instance;
